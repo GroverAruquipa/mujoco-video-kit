@@ -1,0 +1,5 @@
+recordings/
+scenes/
+__pycache__/
+*.tmp.mp4
+*.tmp
